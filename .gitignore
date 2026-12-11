@@ -1,0 +1,10 @@
+# data and third-party code are downloaded at run time (the Saliency4ASD licence forbids redistribution)
+Saliency4ASD/
+TrainingData/
+unisal/
+_repo/
+*.7z
+*.pt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
